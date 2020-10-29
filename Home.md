@@ -18,6 +18,8 @@ _**s-decompose:**_ Este objeto implementa o conceito descrito em Ariza (2005), o
 Esse objeto é útil dentro de nosso processo criando simetrias, ou dando as informações necessárias para criar simetrias a partir de processos randômicos. Ou seja, esteticamente esse processo mostra simetrias onde em um primeiro momento não havia. No exemplo abaixo, temos um patch que busca, em um conjunto de números aleatórios de 16 a 128, aquele conjunto que pode ser representado pela união de 3 ou menos crivos. 
 
 
+
+
 _**s-symmetry-perfil**_: Este objeto busca por crivos simétricos em um terminado espectro de limites. No exemplo abaixo buscaremos simetrias entre limites que vão de 25 até 500 na união dos crivos 1116 e 1916. Na primeira entrada temos os crivos que serão utilizados, na segunda o menor e o maior números de todos os limites testados (testará todos os limites de 25 até 500), e na terceira entrada se estamos trabalhando com união dos crivos na primeira entrada ou com a intersecção dos crivos na primeira entrada, devemos clicar na terceira entrada para mudar as opções ou colocar 1 para união e 2 para intersecção. 
  
 _**s-limite**_: Este objeto constrói crivos permitindo trocar o limite deste crivo. Na primeira entrada temos a Unidade Somatória e o Ponto de Partida separada em listas e na segunda entrada temos o limite que será utilizado. 
