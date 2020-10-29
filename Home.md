@@ -10,8 +10,6 @@ __s-union__: No s-union¬ podemos unir dois ou mais crivos. Assim como o objeto 
 
 _**s-union-l**_: Este objeto constrói uma união de crivos a partir de um único objeto, com ele não é necessário criar e conectar vários objetos, facilitando a construção musical, em termos muito diretos, gastar menos tempo conectando objetos. Abaixo temos o exemplo da comparação da construção do mesmo crivo, o da esquerda a partir dos objetos por Carlos Agon e Moreno Andreatta e a direita a partir de nossos objetos.
 
-![S-union-l](https://lh4.googleusercontent.com/GytZVG2Cwb6vz1sI0DcYSz1--v2AImgwQuuZRhx-KxXeF3FsSxp5_rQz6BQ2j714WAxlxVOnLEvjcMc6svhHjkqrjPjP4uLYOaXZZVwDVaBgWkML31U=w1280)
-
 _**s-intersection-l**_: Este objeto constrói a intersecção de crivos a partir de um único objeto. O objetivo dele é o mesmo que o c-union-l. Abaixo segue a comparação entre os objetos de Andreatta e Agon e nossos objetos.
 
 _**s-perfil**_: Este objeto é responsável por mostrar o perfil de um crivo.
